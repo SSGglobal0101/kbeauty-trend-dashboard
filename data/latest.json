@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T21:01:52.251832+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:41:42.911808+00:00",
   "summary": {
     "total_keywords": 0,
     "platforms": 8,
@@ -63,7 +63,13 @@
   "heatmap": [],
   "region_brands": {},
   "gap_brands": {},
-  "influencers": {},
+  "influencers": {
+    "us": [],
+    "eu": [],
+    "me": [],
+    "zh": [],
+    "sea": []
+  },
   "region_info": {
     "us": {
       "flag": "🇺🇸",
