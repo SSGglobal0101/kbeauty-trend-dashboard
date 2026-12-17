@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T11:30:18.939016+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T05:23:53.724793+00:00",
   "summary": {
     "total_keywords": 0,
     "platforms": 8,
@@ -61,8 +61,20 @@
     }
   ],
   "heatmap": [],
-  "region_brands": {},
-  "gap_brands": {},
+  "region_brands": {
+    "us": [],
+    "eu": [],
+    "me": [],
+    "zh": [],
+    "sea": []
+  },
+  "gap_brands": {
+    "us": [],
+    "eu": [],
+    "me": [],
+    "zh": [],
+    "sea": []
+  },
   "influencers": {},
   "region_info": {
     "us": {
